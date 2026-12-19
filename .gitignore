@@ -1,0 +1,22 @@
+.terraform/
+.terragrunt-cache/
+.bootstrap/
+.state/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+!*.tfvars.example
+crash.log
+crash.*.log
+.DS_Store
+__pycache__/
+*.py[cod]
+provider.tf
+backend.tf
+kubernetes-provider.tf
+
+# Lokalne szkice i oryginalny szablon spoza projektu.
+/wstepny_plan.md
+/docs/wyniki_walidacji.md
+/dokumentacja/lab4.tex
